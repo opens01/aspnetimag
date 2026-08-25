@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+
+<Advertisements>
+
+	<Ad>
+		<ImageUrl>Images\adv-image1.jfif</ImageUrl>
+		<NavigateUrl>https://www.google.com</NavigateUrl>
+		<AlternateText>Special Offer</AlternateText>
+		<Impressions>40</Impressions>
+		<Keyword>Offer</Keyword>
+	</Ad>
+
+	<Ad>
+		<ImageUrl>Images\adv-image2.jfif</ImageUrl>
+		<NavigateUrl>https://www.microsoft.com</NavigateUrl>
+		<AlternateText>New Product</AlternateText>
+		<Impressions>30</Impressions>
+		<Keyword>Product</Keyword>
+	</Ad>
+
+	<Ad>
+		<ImageUrl>Images\adv-image5.jfif</ImageUrl>
+		<NavigateUrl>https://www.github.com</NavigateUrl>
+		<AlternateText>Special Discount</AlternateText>
+		<Impressions>30</Impressions>
+		<Keyword>Discount</Keyword>
+	</Ad>
+
+	<Ad>
+		<ImageUrl>Images\Imagesadv-image3.jfif</ImageUrl>
+		<NavigateUrl>https://www.microsoft.com</NavigateUrl>
+		<AlternateText>New Product</AlternateText>
+		<Impressions>30</Impressions>
+		<Keyword>Product</Keyword>
+	</Ad>
+
+	<Ad>
+		<ImageUrl>Images\Imagesadv-image4.jfif</ImageUrl>
+		<NavigateUrl>https://www.github.com</NavigateUrl>
+		<AlternateText>Special Discount</AlternateText>
+		<Impressions>30</Impressions>
+		<Keyword>Discount</Keyword>
+	</Ad>
+
+</Advertisements>
